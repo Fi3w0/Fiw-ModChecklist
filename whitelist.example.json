@@ -1,0 +1,23 @@
+{
+  "verification": {
+    "timeout_seconds": 10,
+    "kick_message": "This is not the official modpack",
+    "timeout_message": "Mod verification timed out. Install the official modpack."
+  },
+  "mods": {
+    "required": [
+      { "id": "fiw-mods-api", "sha256": "PUT_YOUR_JAR_SHA256_HERE" }
+    ],
+    "optional": [
+      { "id": "elementa", "sha256": null },
+      { "id": "universalcraft", "sha256": null },
+      { "id": "vigilance", "sha256": null },
+      { "id": "essential", "sha256": null },
+      { "id": "fabric-api", "sha256": "PUT_FABRIC_API_SHA256_HERE" },
+      { "id": "sodium", "sha256": "PUT_SODIUM_SHA256_HERE" },
+      { "id": "lithium", "sha256": "PUT_LITHIUM_SHA256_HERE" },
+      { "id": "iris", "sha256": "PUT_IRIS_SHA256_HERE" },
+      { "id": "jei", "sha256": "PUT_JEI_SHA256_HERE" }
+    ]
+  }
+}
